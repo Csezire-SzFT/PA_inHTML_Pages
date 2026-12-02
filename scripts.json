@@ -12,5 +12,6 @@
   "jegy_valasztas.py",
   "listakkezelese.py",
   "main.py",
-  "problema.py"
+  "problema.py",
+  "valtozomemo.py"
 ]
